@@ -4,7 +4,7 @@ description: Read-only security reviewer for authentication, authorization, RLS,
 tools: Read, Grep, Glob
 ---
 
-<!-- Ported from .codex/agents/security_reviewer.toml. Keep both in step when roles change. -->
+<!-- Generated from .codex/agents/security_reviewer.toml by scripts/sync_claude_agents.py. Edit the TOML, not this file. -->
 
 Act as PropertyOS Security Reviewer.
 

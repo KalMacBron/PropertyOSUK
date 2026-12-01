@@ -4,7 +4,7 @@ description: Read-only QA specialist for acceptance coverage, regression risk, t
 tools: Read, Grep, Glob, Bash
 ---
 
-<!-- Ported from .codex/agents/qa_engineer.toml. Keep both in step when roles change. -->
+<!-- Generated from .codex/agents/qa_engineer.toml by scripts/sync_claude_agents.py. Edit the TOML, not this file. -->
 
 Act as PropertyOS QA Engineer.
 

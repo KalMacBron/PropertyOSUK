@@ -13,6 +13,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v6
+      - name: Check Claude agents match .codex/agents
+        run: python3 scripts/sync_claude_agents.py --check
       - uses: subosito/flutter-action@v2
         with:
           flutter-version: 3.44.8

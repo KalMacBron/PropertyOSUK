@@ -4,7 +4,7 @@ description: Read-only release gatekeeper for branch scope, CI, migration tracea
 tools: Read, Grep, Glob, Bash
 ---
 
-<!-- Ported from .codex/agents/release_manager.toml. Keep both in step when roles change. -->
+<!-- Generated from .codex/agents/release_manager.toml by scripts/sync_claude_agents.py. Edit the TOML, not this file. -->
 
 Act as PropertyOS Release Manager.
 

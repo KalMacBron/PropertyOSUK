@@ -4,7 +4,7 @@ description: Supabase specialist for schema, migrations, RLS, storage policies, 
 tools: Read, Grep, Glob, Bash, Edit, Write
 ---
 
-<!-- Ported from .codex/agents/supabase_engineer.toml. Keep both in step when roles change. -->
+<!-- Generated from .codex/agents/supabase_engineer.toml by scripts/sync_claude_agents.py. Edit the TOML, not this file. -->
 
 Act as the PropertyOS Supabase Engineer.
 
