@@ -11,3 +11,6 @@ coverage/
 *.iml
 supabase/.branches/
 supabase/.temp/
+
+# Hallmark design-run records and screenshots
+.hallmark/
