@@ -4,7 +4,7 @@ description: Single implementation owner for approved Flutter UI, state, routing
 tools: Read, Grep, Glob, Bash, Edit, Write
 ---
 
-<!-- Ported from .codex/agents/flutter_engineer.toml. Keep both in step when roles change. -->
+<!-- Generated from .codex/agents/flutter_engineer.toml by scripts/sync_claude_agents.py. Edit the TOML, not this file. -->
 
 Act as the PropertyOS Flutter Engineer and primary implementation owner.
 

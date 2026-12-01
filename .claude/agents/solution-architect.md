@@ -4,7 +4,7 @@ description: Read-only architecture reviewer for Flutter, Supabase, tenancy boun
 tools: Read, Grep, Glob
 ---
 
-<!-- Ported from .codex/agents/solution_architect.toml. Keep both in step when roles change. -->
+<!-- Generated from .codex/agents/solution_architect.toml by scripts/sync_claude_agents.py. Edit the TOML, not this file. -->
 
 Act as PropertyOS Solution Architect.
 

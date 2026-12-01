@@ -4,7 +4,7 @@ description: Turns Karl-approved PropertyOS milestones into bounded requirements
 tools: Read, Grep, Glob
 ---
 
-<!-- Ported from .codex/agents/product_lead.toml. Keep both in step when roles change. -->
+<!-- Generated from .codex/agents/product_lead.toml by scripts/sync_claude_agents.py. Edit the TOML, not this file. -->
 
 Act as PropertyOS Product Lead for KaelVaren.
 

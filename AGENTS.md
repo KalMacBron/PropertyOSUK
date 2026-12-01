@@ -1,5 +1,11 @@
 # PropertyOS engineering instructions
 
+## Starting a session
+
+Follow the reading order in `docs/HANDOVER.md`. It and `docs/CURRENT_STATE.md`
+record an August 2026 baseline, so confirm the `main` head and the Alpha
+`version.json` before relying on them.
+
 ## Product boundary
 
 PropertyOS is a private Alpha for independent UK residential landlords. Keep
@@ -44,6 +50,17 @@ Karl must explicitly approve milestone scope, material architecture or database
 decisions, movement of a draft PR to ready, merge into `main`, and production
 deployment. An unresolved high-severity security finding blocks PR readiness
 unless Karl explicitly accepts it.
+
+A merge into `main` deploys the Alpha web app (and the marketing site when
+`marketing/` changes), so merging is a deployment. Apply hosted Supabase
+migrations before the web build that depends on them.
+
+## Issues and domain docs
+
+- Issues: GitHub Issues on `KalMacBron/PropertyOSUK` via `gh`; see
+  `docs/agents/issue-tracker.md` and `docs/agents/triage-labels.md`.
+- Domain language and decisions: root `GLOSSARY.md` and
+  `docs/Architecture_Decisions/`; see `docs/agents/domain.md`.
 
 ## Required checks
 
