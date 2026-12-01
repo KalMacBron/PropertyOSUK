@@ -65,6 +65,31 @@ Report every unavailable or unrun check explicitly in the PR.
 - Use private organisation-prefixed Storage paths.
 - Do not broaden Data API grants without a tested rationale.
 
+### Applying migrations to the hosted project
+
+The hosted history table (`supabase_migrations.schema_migrations`) must record
+each migration under its repository filename version. The Supabase CLI matches
+migrations by version, so a mismatch makes `supabase db push` re-run migrations
+that are already applied.
+
+- Prefer `supabase db push` from a linked checkout of current `main`: it records
+  the filename version.
+- Never run a migration as plain SQL (SQL editor or `execute_sql`): it leaves no
+  history row.
+- If you apply one through the Supabase connector's `apply_migration`, it records
+  the time of applying instead. In the same session, set that row's `version` and
+  `name` to the filename's.
+- After applying, check that the hosted versions equal the filenames:
+
+  ```sql
+  select version, name from supabase_migrations.schema_migrations order by version;
+  ```
+
+  compared with `ls supabase/migrations`.
+
+`supabase/ops/2026-12-01_repair_migration_history.sql` records the one-off repair
+of the history drift found on 01/12/2026.
+
 ## Branch, PR and approval flow
 
 1. Confirm the approved outcome, acceptance criteria and exclusions.
