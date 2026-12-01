@@ -14,312 +14,299 @@
   <meta name="twitter:card" content="summary">
   <link rel="canonical" href="https://propertyosuk.com/">
   <style>
+/* Hallmark · shape: Conversational FAQ · genre: modern-minimal · theme: brand · redesign: full · job: join · draw: 05b024
+ * paper: oklch(97.1% 0.006 230) · accent: oklch(80.6% 0.158 82) · display: Georgia · body: Helvetica Neue · hero: Banner · nav: floating pill · footer: mast · signature: the live Alpha Today screen, set tall beside its own caption, the first thing under the head
+ * axes: light/roman-serif/warm · posture: restrained, one navy band · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P5 H4 E4 S5 R4 V4 · weakest: H, the hero has no picture of its own; kept it a Banner so the real Today screen starts above the fold instead of a drawn mock */
+/* Hallmark · waive 1 · Georgia display from the existing PropertyOS brand tokens · Georgia is the PropertyOS brand display, and a system face keeps the static page free of font files and third-party requests */
+/* Hallmark · dismissed 42 · the nav is a floating pill named in the stamp, four real section destinations and one programme action */
+/* Hallmark · reworded "A calm starting point for the work that matters." to "What does it look like today?" · the Conversational FAQ shape heads each section with a question */
+/* Hallmark · reworded "Property operations without the spreadsheet sprawl." to the lead under "What does it help with?" · the shape's question heads */
+/* Hallmark · reworded "Created from the work behind the portfolio." and "Built by a UK landlord" to "Who is building it?" with "A UK landlord, from the work behind the portfolio." · 54 names the label and the shape asks a question */
+/* Hallmark · reworded "Self-managing UK landlords with growing portfolios." to the lead under "Is it right for me?" · the shape's question heads */
+/* Hallmark · reworded "You may be a good fit if…" and "It is not currently designed for…" without the ellipsis · F26 names the stub at 375 */
+/* Hallmark · reworded "Clear boundaries, without claims ahead of the evidence." to the lead under "How is my data handled?" · the shape's question heads */
+/* Hallmark · reworded "Help shape PropertyOS after private Alpha testing." to "Can I join the founding programme?" with the line kept in the terms list · the shape's question heads */
+/* Hallmark · dropped the hero trust strip · its three points (built from experience, operational clarity, your records) are each answered by the story, outcomes and data sections below */
+/* Hallmark · reworded "Join the founding landlord programme" to "Founding programme" in the nav and a "founding programme" link in the hero status line · 49 names the wrap, and applications are not open */
+/* Hallmark · reworded "Private Alpha testing" and "Founding programme follows testing" to one hero status line · 54 names the strip */
+/* Hallmark · finish-review: subagent · 8 findings · 7 resolved, 1 answered (7: question heads kept, the shape asks for them and the specific lines sit in the leads) · gap: none */
+/* Hallmark · reworded "Know what needs attention across your properties—before it becomes a problem." to "Know what needs attention across your properties." · 19 names the dash and 58 the length */
+
     :root {
-      --navy: #0b2a3c;
-      --deep-navy: #071f2f;
-      --selected: #194a64;
-      --gold: #f2b426;
-      --gold-dark: #a76a08;
-      --paper: #f3f6f7;
-      --surface: #ffffff;
-      --ink: #102b3d;
-      --muted: #647b8c;
-      --border: #d7e0e5;
-      --success: #238a68;
-      --warning: #d99a16;
-      --critical: #d65353;
-      --max: 1180px;
-      --serif: Georgia, "Times New Roman", serif;
-      --sans: Arial, Helvetica, sans-serif;
-      --mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+      --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+      --text-xs: 0.8125rem; --text-sm: 0.875rem; --text-md: 1rem; --text-lg: 1.25rem; --text-xl: 1.5625rem; --text-2xl: 1.953rem; --text-3xl: 2.441rem;
+      --text-display-s: clamp(2.25rem, 4vw + 0.5rem, 3.75rem); --text-display: clamp(2.75rem, 5vw + 1rem, 5.25rem);
+      --text-section: clamp(2rem, 2.5vw + 1rem, 3.5rem); --text-title: clamp(1.25rem, 0.75vw + 0.875rem, 1.625rem); --text-lead: clamp(1.125rem, 0.35vw + 1rem, 1.375rem);
+      --text-mark: clamp(4rem, 12vw, 11rem);
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --ease-in: cubic-bezier(0.7, 0, 0.84, 0); --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+      --dur-micro: 120ms; --dur-short: 220ms; --dur-long: 420ms;
+      --container: 1440px; --gutter: 64px; --gap-columns: 32px; --section-gap-s: 120px; --section-gap: 144px; --section-gap-l: 176px;
+      --z-base: 1; --z-raised: 10; --z-dropdown: 100; --z-sticky: 200; --z-sticky-nav: 300; --z-modal: 400; --z-toast: 500; --z-tooltip: 600;
+
+      /* Brand: navy, deep navy and gold from the PropertyOS mark */
+      --color-paper: oklch(97.1% 0.006 230);
+      --color-paper-2: oklch(94.4% 0.010 230);
+      --color-paper-3: oklch(91.5% 0.012 232);
+      --color-surface: oklch(99.2% 0.003 230);
+      --color-ink: oklch(27.8% 0.047 241);
+      --color-ink-2: oklch(38.9% 0.068 236);
+      --color-muted: oklch(51% 0.036 244);
+      --color-rule: oklch(88.5% 0.014 232);
+      --color-accent: oklch(80.6% 0.158 82);
+      --color-accent-ink: oklch(23% 0.043 241);
+      --color-gold-text: oklch(50.2% 0.107 70);
+      --color-focus: oklch(50.2% 0.107 70);
+      --color-field: oklch(23% 0.043 241);
+      --color-field-ink: oklch(97.1% 0.006 230);
+      --color-field-body: oklch(85.3% 0.017 231);
+      --color-field-rule: oklch(38% 0.045 238);
+      --color-frame: oklch(27.8% 0.047 241 / 0.1);
+      --color-nav-shadow: oklch(23% 0.043 241 / 0.08);
+
+      --font-display: Georgia, "Times New Roman", ui-serif, serif;
+      --font-body: "Helvetica Neue", Arial, Helvetica, ui-sans-serif, system-ui, sans-serif;
+      --display-weight: 400;
+      --radius-card: 2px; --radius-pill: 999px; --rule-hair: 1px;
+      --tracking-display: -0.025em;
     }
 
     *, *::before, *::after { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body {
-      margin: 0;
-      background: var(--paper);
-      color: var(--ink);
-      font-family: var(--sans);
-      line-height: 1.55;
+    html, body { overflow-x: clip; }
+    html { scroll-behavior: smooth; scroll-padding-top: var(--space-3xl); scrollbar-color: var(--color-muted) var(--color-paper); }
+    body { margin: 0; background: var(--color-paper); color: var(--color-ink); font-family: var(--font-body); font-size: var(--text-md); line-height: 1.55; -webkit-font-smoothing: antialiased; }
+    ::selection { background: color-mix(in oklab, var(--color-accent) 35%, transparent); color: var(--color-ink); }
+    :focus-visible { outline: 3px solid var(--color-focus); outline-offset: 3px; }
+    a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.18em; }
+    h1, h2, h3 { margin: 0; font-family: var(--font-display); font-weight: var(--display-weight); font-synthesis: none; letter-spacing: var(--tracking-display); line-height: 1.05; overflow-wrap: break-word; min-width: 0; text-wrap: balance; }
+    h1 { max-width: 24ch; font-size: var(--text-display); }
+    h2 { max-width: 20ch; font-size: var(--text-section); }
+    h3 { max-width: 40ch; font-size: var(--text-title); line-height: 1.2; letter-spacing: -0.01em; }
+    p { margin: 0; text-wrap: pretty; }
+    p:not([class]) { max-width: 65ch; }
+    .lead { max-width: 46ch; font-size: var(--text-lead); line-height: 1.45; color: var(--color-ink-2); }
+    .small { font-size: var(--text-sm); color: var(--color-muted); max-width: 60ch; }
+    img { display: block; max-width: 100%; height: auto; }
+    .container { width: 100%; max-width: var(--container); margin-inline: auto; padding-inline: var(--gutter); }
+    .grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gap-columns); }
+
+    .skip-link { position: fixed; top: var(--space-sm); left: var(--space-sm); z-index: var(--z-tooltip); padding: var(--space-xs) var(--space-md); background: var(--color-surface); color: var(--color-ink); transform: translateY(-200%); }
+    .skip-link:focus-visible { transform: none; }
+
+    /* Controls */
+    .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 var(--space-lg); border: 1px solid var(--color-ink); border-radius: var(--radius-card); background: var(--color-ink); color: var(--color-paper); font: 700 var(--text-md)/1 var(--font-body); white-space: nowrap; text-decoration: none; cursor: pointer; transition: background-color var(--dur-short) var(--ease-out), border-color var(--dur-short) var(--ease-out), transform var(--dur-micro) var(--ease-out); }
+    .btn:hover { background: var(--color-ink-2); border-color: var(--color-ink-2); }
+    .btn:active { transform: translateY(1px); }
+    .btn:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 3px; }
+    .btn[aria-disabled="true"] { opacity: 0.55; cursor: not-allowed; transform: none; }
+    .btn--quiet { background: transparent; color: var(--color-ink); border-color: var(--color-rule); }
+    .btn--quiet:hover { background: var(--color-paper-2); border-color: var(--color-ink); }
+    .text-link { font-weight: 700; color: var(--color-ink); transition: color var(--dur-short) var(--ease-out); }
+    .text-link:hover { color: var(--color-gold-text); }
+    .text-link:active { color: var(--color-ink-2); }
+
+    /* Nav: a floating pill */
+    .nav-wrap { position: sticky; top: var(--space-sm); z-index: var(--z-sticky-nav); padding-top: var(--space-sm); }
+    .nav { display: flex; align-items: center; gap: var(--space-lg); min-height: 64px; padding: var(--space-xs) var(--space-xs) var(--space-xs) var(--space-md); border: 1px solid var(--color-rule); border-radius: var(--radius-pill); background: var(--color-surface); box-shadow: 0 1px 2px var(--color-nav-shadow); }
+    .brand { display: inline-flex; align-items: center; gap: var(--space-sm); margin-right: auto; text-decoration: none; border-radius: var(--radius-card); }
+    .brand-mark { display: grid; place-items: center; width: 40px; height: 40px; flex-shrink: 0; background: var(--color-accent); color: var(--color-accent-ink); font: 700 1.5rem/1 var(--font-display); }
+    .brand-name { display: block; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; line-height: 1.1; }
+    .brand-state { display: block; margin-top: var(--space-3xs); color: var(--color-muted); font-size: var(--text-xs); line-height: 1.2; }
+    .nav-links { display: flex; align-items: center; gap: var(--space-lg); margin: 0; padding: 0; list-style: none; }
+    .nav-links a { font-size: var(--text-sm); font-weight: 700; text-decoration: none; white-space: nowrap; border-radius: var(--radius-card); transition: color var(--dur-short) var(--ease-out); }
+    .nav-links a:hover { color: var(--color-gold-text); }
+    .nav-links a:active { color: var(--color-ink-2); }
+    .nav .btn { border-radius: var(--radius-pill); }
+
+    /* Hero: Banner */
+    .hero { padding-block: var(--space-3xl) var(--space-2xl); }
+    .hero .grid { row-gap: var(--space-xl); align-items: end; }
+    .hero h1 { grid-column: 1 / -1; }
+    .hero .lead { grid-column: 1 / span 6; }
+    .actions { grid-column: 8 / -1; display: grid; justify-items: end; gap: var(--space-md); text-align: right; }
+    .status { font-size: var(--text-sm); color: var(--color-ink-2); }
+
+    /* Product: the live Alpha */
+    .product { padding-block: var(--space-2xl) var(--section-gap); }
+    .product .grid { row-gap: var(--space-2xl); align-items: start; }
+    .shot { margin: 0; }
+    .shot [data-slot] { border-radius: var(--radius-card); background: var(--color-surface); }
+    .shot [data-slot] > img { position: static; width: 100%; height: auto; outline: 1px solid var(--color-frame); outline-offset: -1px; }
+    .shot figcaption { margin-top: var(--space-sm); font-size: var(--text-sm); color: var(--color-muted); }
+    .shot--today { grid-column: 1 / span 7; grid-row: 1 / span 3; }
+    .product-head { grid-column: 9 / -1; grid-row: 1; padding-top: var(--space-xl); }
+    .product-copy { grid-column: 9 / -1; grid-row: 2; display: grid; gap: var(--space-lg); align-content: start; }
+    .product .grid { row-gap: var(--space-lg); grid-template-rows: auto auto minmax(0, 1fr); }
+    .shot--compliance { grid-column: 9 / -1; grid-row: 3; align-self: end; }
+
+    /* Outcomes: rows */
+    .outcomes { padding-block: var(--section-gap-s) var(--section-gap); border-top: 1px solid var(--color-rule); }
+    .outcomes-head { grid-column: 1 / span 6; display: grid; gap: var(--space-lg); }
+    .outcomes-intro { grid-column: 8 / -1; align-self: end; }
+    .rows { grid-column: 1 / -1; margin: var(--space-2xl) 0 0; padding: 0; list-style: none; border-top: 1px solid var(--color-ink); }
+    .rows > li { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gap-columns); row-gap: var(--space-sm); padding-block: var(--space-xl); border-bottom: 1px solid var(--color-rule); }
+    .rows h3 { grid-column: 1 / span 5; }
+    .rows p { grid-column: 7 / -1; color: var(--color-ink-2); font-size: var(--text-lg); line-height: 1.5; }
+
+    /* Story: the navy band */
+    .story { padding-block: var(--section-gap-s); background: var(--color-field); color: var(--color-field-body); }
+    .story h2 { color: var(--color-field-ink); }
+    .story .lead { color: var(--color-accent); margin-top: var(--space-lg); }
+    .story-head { grid-column: 1 / span 4; }
+    .story-copy { grid-column: 6 / -1; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-xl) var(--gap-columns); font-size: var(--text-lg); line-height: 1.6; }
+    .story-copy b { color: var(--color-field-ink); }
+    .story :focus-visible { outline-color: var(--color-accent); }
+
+    /* Fit: two lists */
+    .fit { padding-block: var(--section-gap-l) var(--section-gap); }
+    .fit-head { grid-column: 1 / span 7; display: grid; gap: var(--space-lg); }
+    .fit-list { grid-column: span 6; margin-top: var(--space-2xl); }
+    .fit-list h3 { padding-bottom: var(--space-md); border-bottom: 1px solid var(--color-ink); }
+    .fit-list ul { margin: 0; padding: 0; list-style: none; }
+    .fit-list li { padding-block: var(--space-md); border-bottom: 1px solid var(--color-rule); font-size: var(--text-lg); }
+    .fit-list--not li { color: var(--color-muted); }
+
+    /* Data and security: rows beside the sign-in screen */
+    .data { padding-block: var(--section-gap-s) var(--section-gap); border-top: 1px solid var(--color-rule); }
+    .data-head { grid-column: 1 / span 7; display: grid; gap: var(--space-lg); }
+    .custody { grid-column: 1 / span 8; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--gap-columns); margin: var(--space-2xl) 0 0; }
+    .custody div { padding-block: var(--space-lg); border-top: 1px solid var(--color-rule); }
+    
+    .custody p { margin: var(--space-xs) 0 0; color: var(--color-ink-2); max-width: 60ch; }
+    .shot--login { grid-column: 10 / -1; grid-row: 1 / span 3; align-self: center; }
+    .truth-note { grid-column: 1 / span 8; margin-top: var(--space-lg); padding: var(--space-lg) var(--space-xl); border-radius: var(--radius-card); background: var(--color-paper-2); color: var(--color-ink); max-width: none; }
+
+    /* Programme: the close */
+    .programme { padding-block: var(--section-gap-s); background: var(--color-paper-2); }
+    .programme-head { grid-column: 1 / span 5; display: grid; gap: var(--space-lg); align-content: start; }
+    .programme-head .text-link { justify-self: start; margin-top: var(--space-md); }
+    .terms { grid-column: 7 / -1; margin: 0; border-top: 1px solid var(--color-ink); }
+    .terms div { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 4fr); gap: var(--gap-columns); padding-block: var(--space-lg); border-bottom: 1px solid var(--color-paper-3); }
+    .terms dt { font-weight: 700; }
+    .terms dd { margin: 0; color: var(--color-ink-2); }
+
+    /* Footer: a mast */
+    footer { padding-block: var(--space-3xl) var(--space-xl); background: var(--color-field); color: var(--color-field-body); }
+    .mast { display: block; font: var(--display-weight) var(--text-mark)/0.9 var(--font-display); letter-spacing: -0.04em; color: var(--color-field-ink); overflow-wrap: break-word; min-width: 0; }
+    .footer-row { display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--space-lg) var(--space-2xl); margin-top: var(--space-xl); padding-top: var(--space-lg); border-top: 1px solid var(--color-field-rule); font-size: var(--text-sm); }
+    .footer-links { display: flex; flex-wrap: wrap; gap: var(--space-sm) var(--space-lg); margin: 0; padding: 0; list-style: none; }
+    .footer-links a { color: var(--color-field-ink); white-space: nowrap; transition: color var(--dur-short) var(--ease-out); }
+    .footer-links a:hover { color: var(--color-accent); }
+    .footer-links a:active { color: var(--color-field-body); }
+    footer :focus-visible { outline-color: var(--color-accent); }
+
+    @media (max-width: 60rem) {
+      :root { --gutter: 24px; --section-gap-s: 80px; --section-gap: 96px; --section-gap-l: 120px; }
+      .nav-links { display: none; }
+      .grid > *, .rows > li > *, .fit-list { grid-column: 1 / -1; }
+      .shot--today, .shot--login { grid-row: auto; }
+      .product .grid { row-gap: var(--space-xl); grid-template-rows: none; }
+      .product-head { padding-top: 0; order: -1; }
+      .product-head, .product-copy, .shot--compliance { grid-row: auto; }
+      .outcomes-intro { margin-top: var(--space-lg); }
+      .hero .lead, .actions { grid-column: 1 / -1; justify-items: start; text-align: left; }
+      .story-copy { margin-top: var(--space-xl); grid-template-columns: minmax(0, 1fr); }
+      .shot--login { max-width: 28rem; margin-top: var(--space-xl); }
+      .terms { margin-top: var(--space-xl); }
     }
-    img, svg { display: block; max-width: 100%; }
-    a { color: inherit; }
-    button, a { -webkit-tap-highlight-color: transparent; }
-    :focus-visible { outline: 3px solid var(--gold); outline-offset: 4px; }
-
-    .skip-link {
-      position: fixed;
-      top: 10px;
-      left: 10px;
-      z-index: 1000;
-      transform: translateY(-160%);
-      background: var(--surface);
-      color: var(--ink);
-      padding: 10px 14px;
-      border: 2px solid var(--gold);
-    }
-    .skip-link:focus { transform: none; }
-    .container { width: min(calc(100% - 40px), var(--max)); margin-inline: auto; }
-    .section { padding: 88px 0; border-bottom: 1px solid var(--border); }
-    .eyebrow {
-      margin: 0 0 18px;
-      color: var(--gold-dark);
-      font: 700 12px/1.3 var(--mono);
-      letter-spacing: .14em;
-      text-transform: uppercase;
-    }
-    h1, h2, h3 { margin: 0; font-family: var(--serif); font-weight: 400; line-height: 1.05; }
-    h1 { max-width: 920px; font-size: clamp(46px, 7.4vw, 92px); letter-spacing: -.035em; }
-    h2 { font-size: clamp(36px, 5vw, 60px); letter-spacing: -.025em; }
-    h3 { font-size: 27px; }
-    p { margin: 0; }
-    .lead { max-width: 720px; color: var(--muted); font-size: clamp(18px, 2vw, 22px); }
-    .fine-print { color: var(--muted); font-size: 13px; }
-
-    .button {
-      display: inline-flex;
-      min-height: 50px;
-      align-items: center;
-      justify-content: center;
-      padding: 13px 22px;
-      border: 1px solid var(--deep-navy);
-      background: var(--deep-navy);
-      color: white;
-      font-weight: 700;
-      text-decoration: none;
-    }
-    .button:hover { background: var(--selected); }
-    .button.secondary { background: transparent; color: var(--ink); border-color: var(--border); }
-    .button.secondary:hover { border-color: var(--ink); }
-
-    .site-header {
-      position: sticky;
-      top: 0;
-      z-index: 20;
-      border-bottom: 1px solid var(--border);
-      background: color-mix(in srgb, var(--paper) 94%, transparent);
-      backdrop-filter: blur(10px);
-    }
-    .header-inner { min-height: 74px; display: flex; align-items: center; gap: 26px; }
-    .brand { display: inline-flex; align-items: center; gap: 13px; margin-right: auto; text-decoration: none; }
-    .brand-mark {
-      width: 42px;
-      height: 42px;
-      display: grid;
-      place-items: center;
-      background: var(--gold);
-      color: var(--deep-navy);
-      font: 700 25px/1 var(--serif);
-    }
-    .brand-name { font-weight: 800; letter-spacing: .13em; text-transform: uppercase; }
-    .brand-state { display: block; margin-top: 2px; color: var(--muted); font: 10px/1.2 var(--mono); letter-spacing: .12em; }
-    nav { display: flex; align-items: center; gap: 24px; }
-    nav a { color: var(--ink); font-size: 14px; font-weight: 700; text-decoration: none; }
-    nav a:hover { color: var(--gold-dark); }
-
-    .hero {
-      position: relative;
-      overflow: hidden;
-      padding: 110px 0 72px;
-      border-bottom: 1px solid var(--border);
-      background-image:
-        linear-gradient(to right, rgb(11 42 60 / .045) 1px, transparent 1px),
-        linear-gradient(to bottom, rgb(11 42 60 / .045) 1px, transparent 1px);
-      background-size: 64px 64px;
-    }
-    .hero::after {
-      content: "";
-      position: absolute;
-      width: 440px;
-      height: 440px;
-      right: -180px;
-      top: -190px;
-      border: 90px solid rgb(11 42 60 / .035);
-      border-radius: 50%;
-    }
-    .alpha-line { display: flex; flex-wrap: wrap; gap: 12px 22px; margin-bottom: 34px; color: var(--muted); font: 11px/1.4 var(--mono); letter-spacing: .12em; text-transform: uppercase; }
-    .alpha-line strong { color: var(--gold-dark); }
-    .hero .lead { margin-top: 30px; }
-    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 36px; }
-    .trust-strip { display: grid; grid-template-columns: repeat(3, 1fr); margin-top: 64px; border-top: 1px solid var(--border); }
-    .trust-item { padding: 19px 28px 0 0; font-size: 14px; }
-    .trust-item + .trust-item { padding-left: 28px; border-left: 1px solid var(--border); }
-    .trust-item b { display: block; margin-bottom: 5px; color: var(--gold-dark); font: 11px/1.2 var(--mono); letter-spacing: .12em; text-transform: uppercase; }
-
-    .proof-grid { display: grid; grid-template-columns: .8fr 1.4fr; gap: 52px; align-items: start; }
-    .alpha-shot { margin: 0; border: 1px solid var(--border); background: var(--surface); box-shadow: 0 18px 50px rgb(7 31 47 / .08); }
-    .alpha-shot img { width: 100%; height: auto; }
-    .alpha-shot figcaption { display: flex; justify-content: space-between; gap: 20px; padding: 12px 15px; border-top: 1px solid var(--border); color: var(--muted); font: 10px/1.35 var(--mono); letter-spacing: .08em; text-transform: uppercase; }
-    .shot-grid { display: grid; grid-template-columns: 1.4fr 1fr; gap: 20px; margin-top: 28px; }
-    .app-frame { border: 1px solid var(--border); background: var(--surface); box-shadow: 0 18px 50px rgb(7 31 47 / .08); }
-    .app-bar { min-height: 44px; display: flex; align-items: center; justify-content: space-between; padding: 0 15px; border-bottom: 1px solid var(--border); color: var(--muted); font: 10px/1 var(--mono); letter-spacing: .1em; text-transform: uppercase; }
-    .app-body { display: grid; grid-template-columns: 178px 1fr; min-height: 430px; }
-    .app-nav { padding: 24px 16px; background: var(--deep-navy); color: #b8cad5; }
-    .app-nav strong { display: block; margin-bottom: 25px; color: white; letter-spacing: .12em; }
-    .app-nav span { display: block; margin: 6px 0; padding: 9px 10px; font-size: 12px; }
-    .app-nav span:first-of-type { border-left: 4px solid var(--gold); background: var(--selected); color: white; }
-    .app-content { padding: 28px; background: var(--paper); }
-    .app-content h3 { font-size: 32px; }
-    .metric-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 24px; }
-    .metric { min-height: 104px; padding: 14px; border: 1px solid var(--border); background: white; }
-    .metric small { color: var(--muted); font: 9px/1.2 var(--mono); letter-spacing: .1em; text-transform: uppercase; }
-    .metric strong { display: block; margin-top: 12px; font: 30px/1 var(--serif); }
-    .attention { margin-top: 12px; border: 1px solid var(--border); background: white; }
-    .attention div { display: flex; justify-content: space-between; gap: 20px; padding: 13px 15px; border-bottom: 1px solid var(--border); font-size: 12px; }
-    .attention div:last-child { border-bottom: 0; }
-    .status-red { color: var(--critical); }
-    .status-amber { color: var(--warning); }
-
-    .outcome-intro { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: end; }
-    .outcomes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 48px; }
-    .card { position: relative; min-height: 320px; padding: 30px; border: 1px solid var(--border); background: var(--surface); }
-    .card::before, .card::after { content: ""; position: absolute; width: 11px; height: 11px; border-color: var(--gold-dark); }
-    .card::before { top: -5px; left: -5px; border-top: 1px solid; border-left: 1px solid; }
-    .card::after { right: -5px; bottom: -5px; border-right: 1px solid; border-bottom: 1px solid; }
-    .card-number { margin-bottom: 50px; color: var(--gold-dark); font: 11px/1 var(--mono); letter-spacing: .12em; }
-    .card p { margin-top: 18px; color: var(--muted); }
-
-    .story { background: var(--deep-navy); color: white; }
-    .story .eyebrow { color: var(--gold); }
-    .story-grid { display: grid; grid-template-columns: .8fr 1.4fr; gap: 64px; }
-    .story-note { padding: 28px; border: 1px solid rgb(255 255 255 / .18); background: rgb(255 255 255 / .04); }
-    .story-note strong { display: block; margin-bottom: 12px; color: var(--gold); font: 11px/1.3 var(--mono); letter-spacing: .13em; text-transform: uppercase; }
-    .story-copy { display: grid; gap: 18px; color: #c4d1d8; font-size: 17px; }
-    .story-copy b { color: white; }
-
-    .fit-grid, .custody-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 44px; }
-    .fit-panel { padding: 30px; border: 1px solid var(--border); background: var(--surface); }
-    .fit-panel ul { display: grid; gap: 12px; margin: 22px 0 0; padding: 0; list-style: none; }
-    .fit-panel li { position: relative; padding-left: 24px; color: var(--muted); }
-    .fit-panel li::before { position: absolute; left: 0; color: var(--gold-dark); content: "+"; font-family: var(--mono); }
-    .fit-panel.not li::before { content: "—"; }
-
-    .custody-card { padding: 26px; border: 1px solid var(--border); background: var(--surface); }
-    .custody-card p { margin-top: 12px; color: var(--muted); }
-    .truth-note { margin-top: 22px; padding: 18px 20px; border-left: 4px solid var(--gold); background: #fff8e8; color: #6e520f; font-size: 14px; }
-
-    .programme { text-align: center; background: var(--surface); }
-    .programme .container { max-width: 850px; }
-    .programme .lead { margin: 24px auto 0; }
-    .programme-status { display: inline-block; margin-top: 30px; padding: 10px 14px; border: 1px solid var(--border); background: var(--paper); color: var(--muted); font: 11px/1.2 var(--mono); letter-spacing: .11em; text-transform: uppercase; }
-    .programme .button { margin-top: 26px; }
-
-    footer { padding: 46px 0; background: var(--deep-navy); color: #a8bdca; }
-    .footer-grid { display: flex; justify-content: space-between; gap: 40px; align-items: flex-start; }
-    footer strong { color: white; letter-spacing: .12em; text-transform: uppercase; }
-    .footer-links { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 18px; }
-    .footer-links a { font-size: 13px; }
-
-    @media (max-width: 900px) {
-      nav { display: none; }
-      .section { padding: 66px 0; }
-      .proof-grid, .story-grid { grid-template-columns: 1fr; }
-      .shot-grid { grid-template-columns: 1fr; }
-      .outcomes { grid-template-columns: 1fr; }
-      .card { min-height: auto; }
-      .card-number { margin-bottom: 28px; }
-      .app-body { grid-template-columns: 145px 1fr; }
-    }
-    @media (max-width: 680px) {
-      .container { width: min(calc(100% - 28px), var(--max)); }
-      .site-header .button { display: none; }
-      .brand-state { display: none; }
-      .hero { padding: 78px 0 54px; }
-      .trust-strip, .outcome-intro, .fit-grid, .custody-grid { grid-template-columns: 1fr; }
-      .trust-item, .trust-item + .trust-item { padding: 15px 0; border-left: 0; border-bottom: 1px solid var(--border); }
-      .app-body { display: block; }
-      .app-nav { display: none; }
-      .app-content { padding: 18px; }
-      .metric-row { grid-template-columns: 1fr; }
-      .metric { min-height: 82px; }
-      .footer-grid { display: grid; }
-      .footer-links { justify-content: flex-start; }
+    @media (max-width: 40rem) {
+      :root { --gutter: 16px; --section-gap-s: 56px; --section-gap: 72px; --section-gap-l: 96px; --gap-columns: 16px; }
+      .nav { gap: var(--space-sm); padding-left: var(--space-xs); }
+      .nav .btn { display: none; }
+      .nav { min-height: 56px; }
+      .hero { padding-block: var(--space-2xl) var(--space-xl); }
+      .actions { justify-items: stretch; }
+      .truth-note { padding: var(--space-md) var(--space-lg); }
+      .terms div { grid-template-columns: minmax(0, 1fr); gap: var(--space-2xs); }
+      .rows p, .fit-list li, .story-copy { font-size: var(--text-md); }
+      .custody { grid-template-columns: minmax(0, 1fr); }
     }
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
+      *, *::before, *::after { transition-duration: 0.01ms !important; }
     }
   </style>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to main content</a>
 
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="#top" aria-label="PropertyOS home">
-        <span class="brand-mark" aria-hidden="true">K</span>
-        <span><span class="brand-name">PropertyOS</span><span class="brand-state">KaelVaren suite · private Alpha</span></span>
-      </a>
-      <nav aria-label="Primary navigation">
-        <a href="#product">Product</a>
-        <a href="#story">Story</a>
-        <a href="#fit">Who it is for</a>
-        <a href="#data">Data &amp; security</a>
-      </nav>
-      <a class="button" href="#programme">Founding programme</a>
+  <div class="nav-wrap">
+    <div class="container">
+      <header class="nav">
+        <a class="brand" href="#top" aria-label="PropertyOS home">
+          <span class="brand-mark" aria-hidden="true">K</span>
+          <span><span class="brand-name">PropertyOS</span><span class="brand-state">KaelVaren suite, private Alpha</span></span>
+        </a>
+        <nav aria-label="Primary navigation">
+          <ul class="nav-links">
+            <li><a href="#product">Product</a></li>
+            <li><a href="#story">Story</a></li>
+            <li><a href="#fit">Who it is for</a></li>
+            <li><a href="#data">Data &amp; security</a></li>
+          </ul>
+        </nav>
+        <a class="btn" href="#programme">Founding programme</a>
+      </header>
     </div>
-  </header>
+  </div>
 
   <main id="main">
     <section class="hero" id="top">
-      <div class="container">
-        <div class="alpha-line"><strong>Private Alpha testing</strong><span>UK residential landlords</span><span>Founding programme follows testing</span></div>
-        <h1>Know what needs attention across your properties—before it becomes a problem.</h1>
+      <div class="container grid">
+        <h1>Know what needs attention across your properties.</h1>
         <p class="lead">PropertyOS brings compliance dates, maintenance, tenancies, tasks, expenses and property records into one clear workspace for self-managing UK landlords.</p>
-        <div class="hero-actions">
-          <a class="button" href="#programme">Join the founding landlord programme</a>
-          <a class="button secondary" href="#product">See the Alpha product</a>
-        </div>
-        <div class="trust-strip" aria-label="PropertyOS principles">
-          <div class="trust-item"><b>Built from experience</b>Designed around the day-to-day work of a UK landlord.</div>
-          <div class="trust-item"><b>Operational clarity</b>Important dates and outstanding work stay visible.</div>
-          <div class="trust-item"><b>Your records</b>Organisation-scoped data with an Excel portfolio export.</div>
+        <div class="actions">
+          <a class="btn" href="#product">See the Alpha product</a>
+          <p class="status">Currently in private Alpha testing. The <a class="text-link" href="#programme">founding programme</a> follows testing.</p>
         </div>
       </div>
     </section>
 
-    <section class="section" id="product">
-      <div class="container proof-grid">
-        <div>
-          <p class="eyebrow">Product evidence · Today</p>
-          <h2>A calm starting point for the work that matters.</h2>
-          <p class="lead" style="margin-top:24px">The private Alpha already brings together property dashboards, compliance, maintenance, tasks, tenancies, expenses, ownership and user roles.</p>
-          <p class="fine-print" style="margin-top:22px">Screenshots are from the live Alpha with organisation and property details excluded. PropertyOS does not certify legal compliance or replace professional legal, tax or accounting advice.</p>
+    <section class="product" id="product" aria-labelledby="product-title">
+      <div class="container grid">
+        <figure class="shot shot--today">
+          <div data-slot="alpha-today" data-kind="product" data-alt="PropertyOS Alpha Today dashboard showing portfolio and compliance summary cards">
+            <img src="propertyosuk-assets/alpha-today.jpg" width="665" height="900" fetchpriority="high" alt="PropertyOS Alpha Today dashboard showing portfolio and compliance summary cards">
+          </div>
+          <figcaption>The Today dashboard in the live Alpha, <time datetime="2026-08-13">13/08/2026</time>.</figcaption>
+        </figure>
+        <div class="product-head">
+          <h2 id="product-title">What does it look like today?</h2>
         </div>
-        <figure class="alpha-shot">
-          <img src="propertyosuk-assets/alpha-today.jpg" width="665" height="900" loading="eager" alt="PropertyOS Alpha Today dashboard showing portfolio and compliance summary cards">
-          <figcaption><span>Live Alpha · Today dashboard</span><span>13/08/2026</span></figcaption>
-        </figure>
-      </div>
-      <div class="container shot-grid" aria-label="More PropertyOS Alpha screenshots">
-        <figure class="alpha-shot">
-          <img src="propertyosuk-assets/alpha-compliance.jpg" width="665" height="390" loading="lazy" alt="PropertyOS Alpha Compliance register showing compliant, due soon, overdue and not recorded totals">
-          <figcaption><span>Live Alpha · Compliance summary</span><span>Management prompts</span></figcaption>
-        </figure>
-        <figure class="alpha-shot">
-          <img src="propertyosuk-assets/alpha-login.jpg" width="941" height="993" loading="lazy" alt="PropertyOS Alpha sign-in page with navy brand panel and account controls">
-          <figcaption><span>Live Alpha · Sign-in</span><span>Email confirmation enabled</span></figcaption>
+        <div class="product-copy">
+          <p class="lead">The private Alpha already brings together property dashboards, compliance, maintenance, tasks, tenancies, expenses, ownership and user roles.</p>
+          <p class="small">Screenshots are from the live Alpha with organisation and property details excluded. PropertyOS does not certify legal compliance or replace professional legal, tax or accounting advice.</p>
+        </div>
+        <figure class="shot shot--compliance">
+          <div data-slot="alpha-compliance" data-kind="product" data-alt="PropertyOS Alpha Compliance register showing compliant, due soon, overdue and not recorded totals">
+            <img src="propertyosuk-assets/alpha-compliance.jpg" width="665" height="390" loading="lazy" alt="PropertyOS Alpha Compliance register showing compliant, due soon, overdue and not recorded totals">
+          </div>
+          <figcaption>The compliance summary. Statuses are management prompts.</figcaption>
         </figure>
       </div>
     </section>
 
-    <section class="section">
-      <div class="container">
-        <div class="outcome-intro">
-          <div><p class="eyebrow">Three outcomes</p><h2>Property operations without the spreadsheet sprawl.</h2></div>
-          <p class="lead">PropertyOS is deliberately focused on helping independent landlords see, record and act—not on replacing letting agents, accountants or professional advisers.</p>
+    <section class="outcomes" aria-labelledby="outcomes-title">
+      <div class="container grid">
+        <div class="outcomes-head">
+          <h2 id="outcomes-title">What does it help with?</h2>
+          <p class="lead">Property operations without the spreadsheet sprawl.</p>
         </div>
-        <div class="outcomes">
-          <article class="card"><div class="card-number">OUTCOME 01</div><h3>See what needs attention today.</h3><p>A portfolio summary surfaces missing compliance records, open tasks, maintenance issues and important tenancy dates, with links to the source records.</p></article>
-          <article class="card"><div class="card-number">OUTCOME 02</div><h3>Track compliance and renewal dates.</h3><p>Record the certificates and dates relevant to each property, keep supporting evidence private and review deterministic reminders before items become overdue.</p></article>
-          <article class="card"><div class="card-number">OUTCOME 03</div><h3>Keep records, tasks and expenses together.</h3><p>Connect property details, tenancy records, maintenance, tasks, expenses and documents in one organisation-scoped workspace.</p></article>
-        </div>
+        <p class="outcomes-intro small">PropertyOS is deliberately focused on helping independent landlords see, record and act, not on replacing letting agents, accountants or professional advisers.</p>
+        <ol class="rows">
+          <li><h3>See what needs attention today.</h3><p>A portfolio summary surfaces missing compliance records, open tasks, maintenance issues and important tenancy dates, with links to the source records.</p></li>
+          <li><h3>Track compliance and renewal dates.</h3><p>Record the certificates and dates relevant to each property, keep supporting evidence private and review deterministic reminders before items become overdue.</p></li>
+          <li><h3>Keep records, tasks and expenses together.</h3><p>Connect property details, tenancy records, maintenance, tasks, expenses and documents in one organisation-scoped workspace.</p></li>
+        </ol>
       </div>
     </section>
 
-    <section class="section story" id="story">
-      <div class="container story-grid">
-        <div class="story-note"><strong>Built by a UK landlord</strong><h2>Created from the work behind the portfolio.</h2></div>
+    <section class="story" id="story" aria-labelledby="story-title">
+      <div class="container grid">
+        <div class="story-head">
+          <h2 id="story-title">Who is building it?</h2>
+          <p class="lead">A UK landlord, from the work behind the portfolio.</p>
+        </div>
         <div class="story-copy">
           <p>PropertyOS began with a familiar problem: property information spread across spreadsheets, calendar reminders, email, documents and memory.</p>
           <p>As a portfolio grows, the risk is not usually a lack of effort. It is that the next important date, repair, task or document is hidden in the wrong place.</p>
@@ -329,47 +316,84 @@
       </div>
     </section>
 
-    <section class="section" id="fit">
-      <div class="container">
-        <p class="eyebrow">Who it is for</p>
-        <h2>Self-managing UK landlords with growing portfolios.</h2>
-        <div class="fit-grid">
-          <div class="fit-panel"><h3>You may be a good fit if…</h3><ul><li>You manage UK residential property yourself.</li><li>You have outgrown spreadsheets and scattered reminders.</li><li>You want property records and operational work in one place.</li><li>You value a clear audit trail and exportable data.</li></ul></div>
-          <div class="fit-panel not"><h3>It is not currently designed for…</h3><ul><li>Letting agencies managing property for multiple clients.</li><li>Commercial property or short-let operations.</li><li>Replacing legal, tax, accounting or compliance advice.</li><li>Landlords operating outside the UK.</li></ul></div>
+    <section class="fit" id="fit" aria-labelledby="fit-title">
+      <div class="container grid">
+        <div class="fit-head">
+          <h2 id="fit-title">Is it right for me?</h2>
+          <p class="lead">Self-managing UK landlords with growing portfolios.</p>
+        </div>
+        <div class="fit-list">
+          <h3>You may be a good fit if</h3>
+          <ul>
+            <li>You manage UK residential property yourself.</li>
+            <li>You have outgrown spreadsheets and scattered reminders.</li>
+            <li>You want property records and operational work in one place.</li>
+            <li>You value a clear audit trail and exportable data.</li>
+          </ul>
+        </div>
+        <div class="fit-list fit-list--not">
+          <h3>It is not currently designed for</h3>
+          <ul>
+            <li>Letting agencies managing property for multiple clients.</li>
+            <li>Commercial property or short-let operations.</li>
+            <li>Replacing legal, tax, accounting or compliance advice.</li>
+            <li>Landlords operating outside the UK.</li>
+          </ul>
         </div>
       </div>
     </section>
 
-    <section class="section" id="data">
-      <div class="container">
-        <p class="eyebrow">Data, access and security</p>
-        <h2>Clear boundaries, without claims ahead of the evidence.</h2>
-        <div class="custody-grid">
-          <article class="custody-card"><h3>Organisation-scoped records</h3><p>Business records are linked to an organisation and protected by database row-level security designed to prevent cross-organisation access.</p></article>
-          <article class="custody-card"><h3>Private documents</h3><p>Uploaded evidence is stored privately and accessed through authorised links rather than public file URLs.</p></article>
-          <article class="custody-card"><h3>Roles and read-only access</h3><p>Owner, Admin, Member and Viewer roles support different capabilities. Viewer write access is blocked in both the interface and database policies.</p></article>
-          <article class="custody-card"><h3>Portfolio export</h3><p>Owners and Admins can download a formatted Excel portfolio report. Bulk document ZIP export is not currently provided.</p></article>
+    <section class="data" id="data" aria-labelledby="data-title">
+      <div class="container grid">
+        <div class="data-head">
+          <h2 id="data-title">How is my data handled?</h2>
+          <p class="lead">Clear boundaries, without claims ahead of the evidence.</p>
         </div>
-        <div class="truth-note"><b>Private Alpha status:</b> email confirmation is enabled. Multi-factor authentication, formal backup/restore evidence and wider security acceptance testing remain planned work and are not being advertised as completed.</div>
+        <div class="custody">
+          <div><h3>Organisation-scoped records</h3><p>Business records are linked to an organisation and protected by database row-level security designed to prevent cross-organisation access.</p></div>
+          <div><h3>Private documents</h3><p>Uploaded evidence is stored privately and accessed through authorised links rather than public file URLs.</p></div>
+          <div><h3>Roles and read-only access</h3><p>Owner, Admin, Member and Viewer roles support different capabilities. Viewer write access is blocked in both the interface and database policies.</p></div>
+          <div><h3>Portfolio export</h3><p>Owners and Admins can download a formatted Excel portfolio report. Bulk document ZIP export is not currently provided.</p></div>
+        </div>
+        <p class="truth-note"><b>Private Alpha status:</b> email confirmation is enabled. Multi-factor authentication, formal backup/restore evidence and wider security acceptance testing remain planned work and are not being advertised as completed.</p>
+        <figure class="shot shot--login">
+          <div data-slot="alpha-login" data-kind="product" data-alt="PropertyOS Alpha sign-in page with navy brand panel and account controls">
+            <img src="propertyosuk-assets/alpha-login.jpg" width="941" height="993" loading="lazy" alt="PropertyOS Alpha sign-in page with navy brand panel and account controls">
+          </div>
+          <figcaption>The Alpha sign-in. Email confirmation is enabled.</figcaption>
+        </figure>
       </div>
     </section>
 
-    <section class="section programme" id="programme">
-      <div class="container">
-        <p class="eyebrow">Founding landlord programme</p>
-        <h2>Help shape PropertyOS after private Alpha testing.</h2>
-        <p class="lead">The programme is intended for a small number of self-managing UK landlords who are willing to test real workflows and give direct, practical feedback.</p>
-        <div class="programme-status">Applications are not being collected yet</div>
-        <p class="fine-print" style="margin-top:18px">Pricing, programme terms and support commitments will be published before anyone is asked to join. No lifetime discount or launch price has been promised.</p>
-        <a class="button" href="#top">Return to the overview</a>
+    <section class="programme" id="programme" aria-labelledby="programme-title">
+      <div class="container grid">
+        <div class="programme-head">
+          <h2 id="programme-title">Can I join the founding programme?</h2>
+          <p class="lead">Applications are not being collected yet.</p>
+          <a class="text-link" href="#top">Return to the overview</a>
+        </div>
+        <dl class="terms">
+          <div><dt>What it is</dt><dd>A founding landlord programme to help shape PropertyOS after private Alpha testing.</dd></div>
+          <div><dt>Who it is for</dt><dd>A small number of self-managing UK landlords who are willing to test real workflows and give direct, practical feedback.</dd></div>
+          <div><dt>When it opens</dt><dd>After the private Alpha feedback has been assessed.</dd></div>
+          <div><dt>Pricing and terms</dt><dd>Pricing, programme terms and support commitments will be published before anyone is asked to join. No lifetime discount or launch price has been promised.</dd></div>
+        </dl>
       </div>
     </section>
   </main>
 
   <footer>
-    <div class="container footer-grid">
-      <div><strong>PropertyOS</strong><p class="fine-print" style="margin-top:10px;color:#a8bdca">A KaelVaren product for self-managing UK residential landlords.<br>Private Alpha · not a compliance certification service.</p></div>
-      <div class="footer-links"><a href="#product">Product</a><a href="#story">Story</a><a href="#data">Data &amp; security</a><a href="#programme">Founding programme</a></div>
+    <div class="container">
+      <p class="mast">PropertyOS</p>
+      <div class="footer-row">
+        <p>A KaelVaren product for self-managing UK residential landlords.<br>Private Alpha. Not a compliance certification service.</p>
+        <ul class="footer-links" aria-label="Footer">
+          <li><a href="#product">Product</a></li>
+          <li><a href="#story">Story</a></li>
+          <li><a href="#data">Data &amp; security</a></li>
+          <li><a href="#programme">Founding programme</a></li>
+        </ul>
+      </div>
     </div>
   </footer>
 </body>
